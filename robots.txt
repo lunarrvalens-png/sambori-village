@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: 
+https://lunarrvalens-png.github.io/sambori-village/sitemap.xml
